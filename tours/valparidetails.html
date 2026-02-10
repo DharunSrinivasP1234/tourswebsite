@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valparai Hills Family Tour | TravelIndia</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Reset */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background-color: #f8fafc;
+        color: #333;
+      }
+
+      /* Header */
+      .header {
+        background: #0ea5a4;
+        color: #fff;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 50px;
+      }
+
+      .logo {
+        font-size: 24px;
+        font-weight: 700;
+      }
+
+      .logo span {
+        color: #fff700;
+      }
+
+      .navbar ul {
+        list-style: none;
+        display: flex;
+        gap: 25px;
+      }
+
+      .navbar a {
+        color: #fff;
+        font-weight: 500;
+        text-decoration: none;
+      }
+
+      .navbar a:hover {
+        color: #fff700;
+      }
+
+      /* Hero Section */
+      .hero-packages {
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+          url("../images/valparai.jpg") center/cover no-repeat;
+        height: 50vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+        padding: 20px;
+      }
+
+      .hero-packages h1 {
+        font-size: 38px;
+        margin-bottom: 10px;
+      }
+
+      .hero-packages p {
+        font-size: 18px;
+      }
+
+      /* Breadcrumb */
+      .breadcrumb {
+        text-align: start;
+        padding: 15px 50px;
+        font-size: 14px;
+        background: #eef7f9;
+      }
+
+      .breadcrumb a {
+        color: #0ea5a4;
+        text-decoration: none;
+      }
+
+      .breadcrumb span {
+        color: #555;
+      }
+
+      /* Package Details */
+      .package-details {
+        max-width: 900px;
+        margin: 50px auto;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        padding: 30px;
+      }
+
+      .package-details h1 {
+        color: #0ea5a4;
+        margin-bottom: 10px;
+      }
+
+      .info {
+        margin-bottom: 20px;
+        font-size: 16px;
+        line-height: 1.6;
+      }
+
+      h3 {
+        color: #0ea5a4;
+        margin-top: 25px;
+      }
+
+      ul {
+        margin: 10px 0 20px 20px;
+        line-height: 1.6;
+      }
+
+      .book-btn {
+        display: inline-block;
+        background: #0ea5a4;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: background 0.3s;
+      }
+
+      .book-btn:hover {
+        background: #098b8a;
+      }
+
+      /* Flip Card Layout */
+      .timing-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        margin-top: 30px;
+        justify-items: center;
+      }
+
+      .flip-card {
+        background: transparent;
+        width: 350px;
+        height: 250px;
+        perspective: 1000px;
+      }
+
+      .flip-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        text-align: center;
+        transition: transform 0.8s ease-in-out;
+        transform-style: preserve-3d;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+      }
+
+      .flip-card:hover .flip-inner {
+        transform: rotateY(180deg);
+      }
+
+      .flip-front,
+      .flip-back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden;
+        border-radius: 12px;
+        overflow: hidden;
+      }
+
+      .flip-front img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(60%);
+      }
+
+      .flip-front h4 {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: #fff;
+        font-size: 22px;
+        font-weight: 600;
+        text-align: center;
+      }
+
+      .flip-back {
+        background: linear-gradient(135deg, #0ea5a4, #098b8a);
+        color: #fff;
+        transform: rotateY(180deg);
+        text-align: center;
+        padding: 25px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .flip-back p {
+        font-size: 16px;
+        margin-top: 8px;
+      }
+
+      /* Price Section */
+      .price-section {
+        background: #fff;
+        max-width: 900px;
+        margin: 50px auto;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .price-section h2 {
+        color: #0ea5a4;
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .price-table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .price-table th,
+      .price-table td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: center;
+      }
+
+      .price-table th {
+        background: #0ea5a4;
+        color: #fff;
+      }
+
+      footer {
+        background: #0ea5a4;
+        color: #fff;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">Travel<span>India</span></div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../destinations.html">Destinations</a></li>
+          <li><a href="../packages.html" class="active">Packages</a></li>
+          <li><a href="../gallery.html">Gallery</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-packages">
+      <div class="hero-text">
+        <h1>Valparai Hills Family Tour</h1>
+        <p>3 Days / 2 Nights — ₹8,499 per person</p>
+      </div>
+    </section>
+
+    <div class="breadcrumb">
+      <a href="../index.html">Home</a> &gt;
+      <a href="../packages.html">Packages</a> &gt;
+      <span>Valparai Hills Family Tour</span>
+    </div>
+
+    <!-- Package Details -->
+    <section class="package-details">
+      <h1>Valparai Hills Family Tour</h1>
+      <p class="info">
+        🌄 3 Days / 2 Nights — ₹8,499 per person<br />
+        Includes accommodation, breakfast, guided sightseeing, and forest safari.
+      </p>
+
+      <h3>🗺️ Tour Highlights</h3>
+      <ul>
+        <li>Explore lush tea plantations and scenic valleys.</li>
+        <li>Visit stunning waterfalls and forest viewpoints.</li>
+        <li>Spot wildlife at Indira Gandhi Wildlife Sanctuary.</li>
+        <li>Enjoy boating, trekking, and jeep rides.</li>
+        <li>Perfect for families, couples, and nature lovers.</li>
+      </ul>
+
+      <h3>🏞️ Valparai Attractions</h3>
+      <div class="timing-container">
+        <!-- Nallamudi Viewpoint -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="../images/nallamudi-viewpoint.jpg" alt="Nallamudi Viewpoint" />
+              <h4>Nallamudi Viewpoint</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Nallamudi Viewpoint</h4>
+              <p>🕗 6:00 AM – 6:00 PM</p>
+              <p>Panoramic view of the Anamalai Hills and tea estates.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Aliyar Dam -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="../images/aliyar-dam.jpg" alt="Aliyar Dam" />
+              <h4>Aliyar Dam</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Aliyar Dam</h4>
+              <p>🕘 9:00 AM – 5:30 PM</p>
+              <p>Peaceful dam site with gardens and boating facilities.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Monkey Falls -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="../images/monkey-falls.jpg" alt="Monkey Falls" />
+              <h4>Monkey Falls</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Monkey Falls</h4>
+              <p>🕘 8:00 AM – 5:00 PM</p>
+              <p>Natural waterfall surrounded by dense forest—great for family outings.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sholayar Dam -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="../images/sholayar-dam.jpg" alt="Sholayar Dam" />
+              <h4>Sholayar Dam</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Sholayar Dam</h4>
+              <p>🕗 8:00 AM – 6:00 PM</p>
+              <p>Massive dam amidst misty hills and serene surroundings.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Balaji Temple -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="../images/balaji-temple.jpg" alt="Balaji Temple" />
+              <h4>Balaji Temple</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Balaji Temple</h4>
+              <p>🕕 7:00 AM – 6:00 PM</p>
+              <p>Spiritual temple maintained by Peria Karamalai Tea Estate.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Nirar Dam -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="../images/nirar-dam.jpg" alt="Nirar Dam" />
+              <h4>Nirar Dam</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Nirar Dam</h4>
+              <p>🕗 8:00 AM – 5:30 PM</p>
+              <p>Beautiful twin dam site surrounded by forest and hills.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Loam’s View Point -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="../images/loams-viewpoint.jpg" alt="Loam’s View Point" />
+              <h4>Loam’s View Point</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Loam’s View Point</h4>
+              <p>🕗 6:00 AM – 6:00 PM</p>
+              <p>Famous 9th hairpin bend viewpoint offering valley views.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grass Hills -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="../images/grass-hills.jpg" alt="Grass Hills" />
+              <h4>Grass Hills</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Grass Hills</h4>
+              <p>🕗 6:00 AM – 6:00 PM</p>
+              <p>Stunning meadows inside the Indira Gandhi Wildlife Sanctuary.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chinna Kallar Falls -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="../images/chinna-kallar.jpg" alt="Chinna Kallar Falls" />
+              <h4>Chinna Kallar Falls</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Chinna Kallar Falls</h4>
+              <p>🕘 9:00 AM – 5:00 PM</p>
+              <p>Known as the “Cherrapunji of South India” with dense forests and waterfalls.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3>📅 Cancellation Policy</h3>
+      <ul>
+        <li>Free cancellation up to 48 hours before travel date.</li>
+        <li>50% refund within 24 hours of trip start date.</li>
+        <li>No refund for same-day cancellations or no-shows.</li>
+      </ul>
+
+      <a href="../tours-valparai.html" class="book-btn">Book Valparai Tour Now</a>
+    </section>
+
+    <section class="price-section">
+      <h2>💰 Tour Pricing</h2>
+      <table class="price-table">
+        <tr>
+          <th>Category</th>
+          <th>Price (Per Person)</th>
+          <th>Includes</th>
+        </tr>
+        <tr>
+          <td>Adult</td>
+          <td>₹8,499</td>
+          <td>Hotel + Breakfast + Sightseeing + Transfers</td>
+        </tr>
+        <tr>
+          <td>Child (Below 10 Years)</td>
+          <td>₹4,999</td>
+          <td>Shared Accommodation + Meals</td>
+        </tr>
+        <tr>
+          <td>Couple</td>
+          <td>₹15,999</td>
+          <td>Private Jeep Safari + Candlelight Dinner</td>
+        </tr>
+      </table>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 TravelIndia Tours. All Rights Reserved.</p>
+      <div class="socials">
+        <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">YouTube</a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelIndia Tours | Packages</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="packages.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">Travel<span>India</span></div>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="packages.html" class="active">Packages</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-packages">
+    <div class="hero-text">
+      <h1>Explore Our Exclusive Packages</h1>
+      <p>Choose from Family, Friends, Honeymoon, or Couple packages for your next adventure!</p>
+    </div>
+  </section>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> &gt; <span>Packages</span>
+  </div>
+
+  <!-- 🔍 Filter Section -->
+  <section class="filter-section">
+    <h2>Find Your Perfect Tour</h2>
+    <form class="filter-form">
+      <div class="filter-group">
+        <label>Where</label>
+        <select>
+          <option value="">Select Destination</option>
+          <option>Ooty</option>
+          <option>Kodaikanal</option>
+          <option>Kerala</option>
+          <option>Valparai</option>
+          <option>Goa</option>
+          <option>Andaman</option>
+          <option>Lakshadweep</option>
+          <option>Yercaud</option>
+          <option>Maldives</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label>When</label>
+        <input type="date">
+      </div>
+
+      <div class="filter-group">
+        <label>Duration</label>
+        <select>
+          <option value="">Select Duration</option>
+          <option>1-3 Days</option>
+          <option>4-6 Days</option>
+          <option>7+ Days</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label>Price Range (₹)</label>
+        <input type="range" min="5000" max="50000" value="15000" step="1000" id="priceRange">
+        <span id="priceValue">₹15,000</span>
+      </div>
+
+      <button type="submit" class="filter-btn">Find Tours</button>
+    </form>
+  </section>
+
+  <!-- Family Packages -->
+  <section class="packages">
+    <h2>Family Packages</h2>
+    <div class="package-grid">
+      <div class="pkg-card">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=600" alt="Ooty Family Tour">
+        <div class="pkg-content">
+          <h3>Ooty Family Tour</h3>
+          <p>3 Days / 2 Nights — ₹7,999</p>
+          <a href="../tours/ootydetails.html" class="btn">Book Now</a>
+        </div>
+      </div>
+      <div class="pkg-card">
+        <img src="images/kerpac.jpeg" alt="Kerala Family Tour">
+        <div class="pkg-content">
+          <h3>Kerala Backwaters Family</h3>
+          <p>4 Days / 3 Nights — ₹10,999</p>
+          <a href="../tours/Keraladetails.html" class="btn">Book Now</a>
+        </div>
+      </div>
+       <div class="pkg-card">
+      <img src="images/valparai.jpg" alt="Valparai Family Tour">
+      <div class="pkg-content">
+        <h3>Valparai Hills Family Tour</h3>
+        <p>3 Days / 2 Nights — ₹8,499</p>
+        <a href="../tours/valparidetails.html" class="btn">Book Now</a>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- Friends Packages -->
+  <section class="packages">
+    <h2>Friends Packages</h2>
+    <div class="package-grid">
+      <div class="pkg-card">
+        <img src="images/goa.jpg" alt="Goa Friends Tour">
+        <div class="pkg-content">
+          <h3>Goa Friends Getaway</h3>
+          <p>3 Days / 2 Nights — ₹8,999</p>
+          <a href="booking.html" class="btn">Book Now</a>
+        </div>
+      </div>
+      <div class="pkg-card">
+        <img src="images/manali.jpg" alt="Manali Friends Tour">
+        <div class="pkg-content">
+          <h3>Manali Adventure Trip</h3>
+          <p>4 Days / 3 Nights — ₹12,999</p>
+          <a href="booking.html" class="btn">Book Now</a>
+        </div>
+      </div>
+       <div class="pkg-card">
+        <img src="images/kodikanel.jpg" alt="Kodaikanal Friends Tour">
+        <div class="pkg-content">
+          <h3>Kodaikanal Adventure Trip</h3>
+          <p>4 Days / 3 Nights — ₹15,999</p>
+          <a href="booking.html" class="btn">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Honeymoon Packages -->
+  <section class="packages">
+    <h2>Honeymoon Packages</h2>
+    <div class="package-grid">
+      <div class="pkg-card">
+        <img src="images/kerpac2.jpg" alt="Kerala Honeymoon Tour">
+        <div class="pkg-content">
+          <h3>Kerala Honeymoon</h3>
+          <p>4 Days / 3 Nights — ₹15,999</p>
+          <a href="booking.html" class="btn">Book Now</a>
+        </div>
+      </div>
+
+      <div class="pkg-card">
+        <img src="images/adpac.jpg" alt="Andaman Honeymoon Tour">
+        <div class="pkg-content">
+          <h3>Andaman Escape</h3>
+          <p>5 Days / 4 Nights — ₹25,999</p>
+          <a href="booking.html" class="btn">Book Now</a>
+        </div>
+      </div>
+
+      <div class="pkg-card">
+        <img src="images/lakshadweep.jpg" alt="Lakshadweep Honeymoon Tour">
+        <div class="pkg-content">
+          <h3>Lakshadweep Island Romance</h3>
+          <p>5 Days / 4 Nights — ₹28,999</p>
+          <a href="booking.html" class="btn">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 💑 Couple Packages -->
+  <section class="packages">
+    <h2>Couple Packages</h2>
+    <div class="package-grid">
+
+      <div class="pkg-card">
+        <img src="images/maldives2.jpeg" alt="Maldives Couple Tour">
+        <div class="pkg-content">
+          <h3>Maldives Couple Paradise</h3>
+          <p>5 Days / 4 Nights — ₹55,999</p>
+          <a href="booking.html" class="btn">Book Now</a>
+        </div>
+      </div>
+
+      <div class="pkg-card">
+        <img src="images/yercaud2.jpg" alt="Yercaud Couple Tour">
+        <div class="pkg-content">
+          <h3>Yercaud Romantic Hills</h3>
+          <p>3 Days / 2 Nights — ₹9,499</p>
+          <a href="booking.html" class="btn">Book Now</a>
+        </div>
+      </div>
+
+      <div class="pkg-card">
+        <img src="images/goa2.jpg" alt="Goa Couple Tour">
+        <div class="pkg-content">
+          <h3>Goa Beachside Romance</h3>
+          <p>4 Days / 3 Nights — ₹12,499</p>
+          <a href="booking.html" class="btn">Book Now</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2025 TravelIndia Tours. All Rights Reserved.</p>
+      <div class="socials">
+        <a href="#">Facebook</a> |
+        <a href="#">Instagram</a> |
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

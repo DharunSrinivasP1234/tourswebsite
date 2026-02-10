@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ooty Family Tour Package | TravelIndia</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet">
+    <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f8fafc;
+      color: #333;
+    }
+
+    /* Header */
+    .header {
+      background: #0ea5a4;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 50px;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    .logo span {
+      color: #fff700;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .navbar a {
+      color: #fff;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .navbar a:hover {
+      color: #fff700;
+    }
+
+    /* Hero Section */
+    .hero-packages {
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('../images/slide13.jpeg') center/cover no-repeat;
+      height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .hero-packages h1 {
+      font-size: 38px;
+      margin-bottom: 10px;
+    }
+
+    .hero-packages p {
+      font-size: 18px;
+    }
+
+    /* Breadcrumb */
+    .breadcrumb {
+      text-align: start;
+      padding: 15px 50px;
+      font-size: 14px;
+      background: #eef7f9;
+    }
+
+    .breadcrumb a {
+      color: #0ea5a4;
+      text-decoration: none;
+    }
+
+    .breadcrumb span {
+      color: #555;
+    }
+
+    /* Package Details */
+    .package-details {
+      max-width: 900px;
+      margin: 50px auto;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      padding: 30px;
+    }
+
+    .package-details h1 {
+      color: #0ea5a4;
+      margin-bottom: 10px;
+    }
+
+    .info {
+      margin-bottom: 20px;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    h3 {
+      color: #0ea5a4;
+      margin-top: 25px;
+    }
+
+    ul {
+      margin: 10px 0 20px 20px;
+      line-height: 1.6;
+    }
+
+    .book-btn {
+      display: inline-block;
+      background: #0ea5a4;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .book-btn:hover {
+      background: #098b8a;
+    }
+
+  /* --- Flip Card Layout --- */
+.timing-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-top: 30px;
+  justify-items: center;
+}
+
+.flip-card {
+  background: transparent;
+  width: 400px;
+  height: 250px;
+  perspective: 1000px;
+}
+
+.flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s ease-in-out;
+  transform-style: preserve-3d;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.flip-card:hover .flip-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-front,
+.flip-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+}
+
+/* FRONT SIDE */
+.flip-front {
+  background: #000;
+  position: relative;
+}
+
+.flip-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  filter: brightness(50%);
+  display: block;
+  opacity: 0.9;
+}
+
+.flip-front h4 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.6);
+  width: 90%;
+  line-height: 1.4;
+  z-index: 2;
+}
+
+/* BACK SIDE */
+.flip-back {
+  background: linear-gradient(135deg, #0ea5a4, #098b8a);
+  color: #fff;
+  transform: rotateY(180deg);
+  text-align: center;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.flip-back h4 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.flip-back p {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* ✅ Price Section */
+.price-section {
+  background: #fff;
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.price-section h2 {
+  color: #0ea5a4;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+}
+
+.price-table th, .price-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.price-table th {
+  background: #0ea5a4;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ✅ Availability Section */
+.availability-section {
+  background: #f9fdfd;
+  max-width: 900px;
+  margin: 30px auto 60px;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.availability-section h2 {
+  color: #0ea5a4;
+  margin-bottom: 20px;
+}
+
+.availability-form input,
+.availability-form select {
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.check-btn {
+  background: #0ea5a4;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.check-btn:hover {
+  background: #098b8a;
+}
+
+/* Footer */
+footer {
+  background: #0ea5a4;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.socials a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  color: #fff700;
+}
+
+@media (max-width: 768px) {
+  .timing-container {
+    grid-template-columns: 1fr;
+  }
+  .flip-card {
+    width: 100%;
+  }
+}
+/* --- Flip Card Layout --- */ .timing-container { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; margin-top: 30px; justify-items: center; } .flip-card { background: transparent; width: 400px; height: 250px; perspective: 1000px; } .flip-inner { position: relative; width: 100%; height: 100%; text-align: center; transition: transform 0.8s ease-in-out; transform-style: preserve-3d; border-radius: 12px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15); } .flip-card:hover .flip-inner { transform: rotateY(180deg); } .flip-front, .flip-back { position: absolute; width: 100%; height: 100%; backface-visibility: hidden; border-radius: 12px; overflow: hidden; top: 0; left: 0; } /* ---------- FRONT SIDE ---------- */ .flip-front { background: #000; /* fixes flash from white background */ position: relative; } .flip-front img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; filter: brightness(50%); display: block; opacity: 0.9; /* softens it slightly for a smooth flip */ } /* Centered text on front */ .flip-front h4 { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: #fff; font-size: 22px; font-weight: 600; text-align: center; text-shadow: 0 2px 5px rgba(0, 0, 0, 0.6); width: 90%; line-height: 1.4; z-index: 2; } /* ---------- BACK SIDE ---------- */ .flip-back { background: linear-gradient(135deg, #0ea5a4, #098b8a); color: #fff; transform: rotateY(180deg); text-align: center; padding: 30px 20px; display: flex; flex-direction: column; justify-content: center; align-items: center; } .flip-back h4 { font-size: 20px; margin-bottom: 12px; } .flip-back p { font-size: 16px; font-weight: 500; }
+  </style>
+  </head>
+  <body>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">Travel<span>India</span></div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../destinations.html">Destinations</a></li>
+          <li><a href="../packages.html" class="active">Packages</a></li>
+          <li><a href="../blogs.html">Blogs</a></li>
+          <li><a href="../gallery.html">Gallery</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-packages">
+      <div class="hero-text">
+        <h1>Ooty Family Tour Package</h1>
+        <p>Enjoy the beauty of the Nilgiris with your loved ones — a refreshing
+          3-day getaway.</p>
+      </div>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+      <a href="../index.html">Home</a> &gt;
+      <a href="../packages.html">Packages</a> &gt;
+      <span>Ooty Family Tour</span>
+    </div>
+
+    <!-- Package Details Section -->
+    <section class="package-details">
+      <h1>Ooty Family Tour Package</h1>
+      <p class="info">🌿 3 Days / 2 Nights — ₹7,999 per person<br>
+        Includes accommodation, breakfast, sightseeing, and local transfers.</p>
+
+      <h3>🗺️ Tour Highlights</h3>
+      <ul>
+        <li>Visit the famous Ooty Lake for boating</li>
+        <li>Explore Botanical Gardens and Rose Garden</li>
+        <li>Enjoy the scenic Nilgiri Mountain Railway ride</li>
+        <li>Tour Doddabetta Peak for panoramic views</li>
+        <li>Relax at Pykara Waterfalls and Dam</li>
+      </ul>
+
+      <h3>🕒 Opening & Closing Timings</h3>
+
+      <!-- 3D Flip Cards -->
+      <div class="timing-container">
+        <!-- 1️⃣ Botanical Garden -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"> <img src="../images/garden2.jpg"
+                alt="Ooty Botanical Garden">
+              <h4>Ooty Botanical Garden</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Ooty Botanical Garden</h4>
+              <p>🕗 8:00 AM – 6:00 PM</p>
+              <p>Spread across 55 acres, this garden showcases thousands of
+                plant species, lush lawns, and a fossilized tree trunk over 20
+                million years old.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 2️⃣ Ooty Lake -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"> <img src="../images/lake2.jpg"
+                alt="Ooty Lake">
+              <h4>Ooty Lake</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Ooty Lake</h4>
+              <p>🕘 9:00 AM – 5:30 PM</p>
+              <p>A man-made lake surrounded by eucalyptus trees where you can
+                enjoy boating, cycling, and horse rides.</p>
+            </div>
+          </div>
+        </div> <!-- 3️⃣ Doddabetta Peak -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"> <img src="../images/peak.jpg"
+                alt="Doddabetta Peak">
+              <h4>Doddabetta
+                Peak</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Doddabetta
+                Peak</h4>
+              <p>🕖 7:00 AM – 6:00 PM</p>
+              <p>The highest peak in the
+                Nilgiris, offering panoramic views of the surrounding valleys
+                and lush greenery.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 4️⃣ Rose Garden -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"> <img src="../images/rosegarden.jpeg"
+                alt="Rose Garden">
+              <h4>Rose
+                Garden</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Rose Garden</h4>
+              <p>🕣 8:30 AM – 6:00 PM</p>
+              <p>Home to over 20,000 varieties of
+                roses, this garden blooms year-round and offers a colorful
+                floral experience.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 5️⃣ Avalanche Lake -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"> <img src="../images/avalanche.jpg"
+                alt="Avalanche Lake">
+              <h4>Avalanche Lake</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Avalanche Lake</h4>
+              <p>🕗 8:00 AM – 5:00 PM</p>
+              <p>Surrounded
+                by thick forests and mountains, it’s an ideal spot for trout
+                fishing, camping, and nature walks.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 6️⃣ Dolphin’s Nose -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"> <img src="../images/dolphins-nose.jpg"
+                alt="Dolphin’s Nose">
+              <h4>Dolphin’s Nose</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Dolphin’s Nose</h4>
+              <p>🕗 8:00 AM – 6:00 PM</p>
+              <p>Offers
+                breathtaking views of Catherine Falls and lush tea estates from
+                its unique rock formation resembling a dolphin’s nose.</p>
+            </div>
+          </div>
+        </div> <!-- 7️⃣ Tea Factory & Museum -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="../images/Tea-factory-and-tea-museum.jpg"
+                alt="Tea Factory & Museum">
+              <h4>Tea Factory & Museum</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Tea Factory & Museum</h4>
+              <p>🕘 9:00 AM
+                – 6:00 PM</p>
+              <p>Learn about the process of tea making, sample
+                fresh Nilgiri tea, and enjoy panoramic views of tea gardens.</p>
+            </div>
+          </div>
+        </div> <!-- 8️⃣ Pykara Lake -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="../images/pykara.jpg" alt="Pykara Lake">
+              <h4>Pykara
+                Lake</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Pykara Lake</h4>
+              <p>🕙 10:00 AM – 5:30 PM</p>
+              <p>A serene lake surrounded by
+                forests, known for its boat rides and nearby waterfall offering
+                stunning photo spots.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 9️⃣ Emerald Lake -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"> <img src="../images/emerald.jpg"
+                alt="Emerald Lake">
+              <h4>Emerald
+                Lake</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Emerald Lake</h4>
+              <p>🕗 8:00 AM – 5:00 PM</p>
+              <p>A peaceful lake in the Silent
+                Valley area, perfect for bird watching and photography with its
+                turquoise waters.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 🔟 Nilgiri Mountain Railway -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"> <img src="../images/train.jpg"
+                alt="Nilgiri Mountain Railway">
+              <h4>Nilgiri Mountain Railway</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Nilgiri Mountain Railway</h4>
+              <p>🕘 7:00 AM – 6:00 PM</p>
+              <p>A
+                UNESCO World Heritage toy train offering scenic rides through
+                tunnels, bridges, and lush tea gardens.</p>
+            </div>
+          </div>
+        </div>
+        <!-- 11️⃣ St. Stephen’s Church -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"> <img src="../images/church.jpg"
+                alt="St. Stephen’s Church">
+              <h4>St.
+                Stephen’s Church</h4>
+            </div>
+            <div class="flip-back">
+              <h4>St.
+                Stephen’s Church</h4>
+              <p>🕘 9:00 AM – 5:00 PM</p>
+              <p>One of the
+                oldest churches in the Nilgiris, known for its stunning
+                stained-glass windows and colonial charm.</p>
+            </div>
+          </div>
+        </div> <!-- 12️⃣ Thunder World (Ooty Dinosaur Park) -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="../images/thunder-world.jpg" alt="Thunder World">
+              <h4>Thunder World</h4>
+            </div>
+            <div class="flip-back">
+              <h4>Thunder
+                World (Dinosaur Park)</h4>
+              <p>🕘 10:00 AM – 6:00 PM</p>
+              <p>An
+                amusement park featuring dinosaur models, 3D shows, and fun
+                activities for kids and families near Ooty Lake.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3>📅 Cancellation Policy</h3>
+      <ul>
+        <li>Free cancellation up to 48 hours before the trip.</li>
+        <li>50% refund if cancelled within 24 hours of the trip start date.</li>
+        <li>No refund for same-day cancellations or no-shows.</li>
+      </ul>
+
+      <a href="../tours.html" class="book-btn">Explore Ooty Places</a>
+    </section>
+
+    <!-- 💰 Price Section -->
+    <section class="price-section">
+      <h2>💰 Tour Pricing</h2>
+      <table class="price-table">
+        <tr>
+          <th>Category</th>
+          <th>Price (Per Person)</th>
+          <th>Includes</th>
+        </tr>
+        <tr>
+          <td>Adult</td>
+          <td>₹7,999</td>
+          <td>Hotel + Breakfast + Sightseeing</td>
+        </tr>
+        <tr>
+          <td>Child (Below 10 Years)</td>
+          <td>₹4,499</td>
+          <td>Shared Accommodation + Meals</td>
+        </tr>
+        <tr>
+          <td>Couple</td>
+          <td>₹14,999</td>
+          <td>Private Room + Candlelight Dinner</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- 📅 Availability Section -->
+    <section class="availability-section">
+      <h2>📅 Check Availability and Booking</h2>
+      <form class="availability-form">
+        <input type="date" required>
+        <select required>
+          <option value>Select Number of Travelers</option>
+          <option>1 Traveler</option>
+          <option>2 Travelers</option>
+          <option>3 Travelers</option>
+          <option>4+ Travelers</option>
+        </select>
+        <button type="submit" class="check-btn">Check Availability</button>
+        <a href="../booking.html" class="book-btn">Proceed to Booking</a>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <p>&copy; 2025 TravelIndia Tours. All Rights Reserved.</p>
+        <div class="socials">
+          <a href="#">Facebook</a> |
+          <a href="#">Instagram</a> |
+          <a href="#">YouTube</a>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>

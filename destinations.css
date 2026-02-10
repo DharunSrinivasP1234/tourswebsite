@@ -1,0 +1,149 @@
+/* Global */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f8fafc;
+  color: #333;
+}
+
+header {
+  background: #0ea5a4;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 50px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #fff700;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #fff700;
+}
+
+/* Hero Section */
+.hero-dest {
+  background:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600') center/cover no-repeat;
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero-dest h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.hero-dest p {
+  font-size: 18px;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  text-align: start;
+  padding: 15px;
+  font-size: 14px;
+  background: #eef7f9;
+}
+
+.breadcrumb a {
+  color: #0ea5a4;
+  text-decoration: none;
+}
+
+.breadcrumb span {
+  color: #555;
+}
+
+/* Destinations Section */
+.destinations {
+  padding: 50px 10%;
+}
+
+.destination-item {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+}
+
+.destination-item.reverse {
+  flex-direction: row-reverse;
+}
+
+.destination-item img {
+  width: 500px;
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.destination-text {
+  flex: 1;
+}
+
+.destination-text h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.destination-text p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Footer */
+footer {
+  background: #0ea5a4;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+.socials a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  color: #fff700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .destination-item,
+  .destination-item.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .destination-item img {
+    margin-bottom: 20px;
+  }
+}

@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kerala Backwaters Family Tour | TravelIndia</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Reset */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background-color: #f8fafc;
+        color: #333;
+      }
+
+      /* Header */
+      .header {
+        background: #0ea5a4;
+        color: #fff;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 50px;
+      }
+
+      .logo {
+        font-size: 24px;
+        font-weight: 700;
+      }
+
+      .logo span {
+        color: #fff700;
+      }
+
+      .navbar ul {
+        list-style: none;
+        display: flex;
+        gap: 25px;
+      }
+
+      .navbar a {
+        color: #fff;
+        font-weight: 500;
+        text-decoration: none;
+      }
+
+      .navbar a:hover {
+        color: #fff700;
+      }
+
+      /* Hero Section */
+      .hero-packages {
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+          url("../images/slide14.jpg") center/cover no-repeat;
+        height: 50vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+        padding: 20px;
+      }
+
+      .hero-packages h1 {
+        font-size: 38px;
+        margin-bottom: 10px;
+      }
+
+      .hero-packages p {
+        font-size: 18px;
+      }
+
+      /* Breadcrumb */
+      .breadcrumb {
+        text-align: start;
+        padding: 15px 50px;
+        font-size: 14px;
+        background: #eef7f9;
+      }
+
+      .breadcrumb a {
+        color: #0ea5a4;
+        text-decoration: none;
+      }
+
+      .breadcrumb span {
+        color: #555;
+      }
+
+      /* Package Details */
+      .package-details {
+        max-width: 900px;
+        margin: 50px auto;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        padding: 30px;
+      }
+
+      .package-details h1 {
+        color: #0ea5a4;
+        margin-bottom: 10px;
+      }
+
+      .info {
+        margin-bottom: 20px;
+        font-size: 16px;
+        line-height: 1.6;
+      }
+
+      h3 {
+        color: #0ea5a4;
+        margin-top: 25px;
+      }
+
+      ul {
+        margin: 10px 0 20px 20px;
+        line-height: 1.6;
+      }
+
+      .book-btn {
+        display: inline-block;
+        background: #0ea5a4;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: background 0.3s;
+      }
+
+      .book-btn:hover {
+        background: #098b8a;
+      }
+
+      /* --- Flip Card Layout --- */
+      .timing-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        margin-top: 30px;
+        justify-items: center;
+      }
+
+      .flip-card {
+        background: transparent;
+        width: 400px;
+        height: 250px;
+        perspective: 1000px;
+      }
+
+      .flip-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        text-align: center;
+        transition: transform 0.8s ease-in-out;
+        transform-style: preserve-3d;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+      }
+
+      .flip-card:hover .flip-inner {
+        transform: rotateY(180deg);
+      }
+
+      .flip-front,
+      .flip-back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden;
+        border-radius: 12px;
+        overflow: hidden;
+        top: 0;
+        left: 0;
+      }
+
+      .flip-front {
+        background: #000;
+        position: relative;
+      }
+
+      .flip-front img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 12px;
+        filter: brightness(55%);
+      }
+
+      .flip-front h4 {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: #fff;
+        font-size: 22px;
+        font-weight: 600;
+        text-align: center;
+        text-shadow: 0 2px 5px rgba(0, 0, 0, 0.6);
+        width: 90%;
+      }
+
+      .flip-back {
+        background: linear-gradient(135deg, #0ea5a4, #098b8a);
+        color: #fff;
+        transform: rotateY(180deg);
+        text-align: center;
+        padding: 30px 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .flip-back p {
+        font-size: 16px;
+        margin-top: 8px;
+      }
+
+      /* Price Section */
+      .price-section {
+        background: #fff;
+        max-width: 900px;
+        margin: 50px auto;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .price-section h2 {
+        color: #0ea5a4;
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .price-table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .price-table th,
+      .price-table td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: center;
+      }
+
+      .price-table th {
+        background: #0ea5a4;
+        color: #fff;
+      }
+
+      /* ✅ Availability Section */
+.availability-section {
+  background: #f9fdfd;
+  max-width: 900px;
+  margin: 30px auto 60px;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.availability-section h2 {
+  color: #0ea5a4;
+  margin-bottom: 20px;
+}
+
+.availability-form input,
+.availability-form select {
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.check-btn {
+  background: #0ea5a4;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.check-btn:hover {
+  background: #098b8a;
+}
+
+
+      /* Footer */
+      footer {
+        background: #0ea5a4;
+        color: #fff;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+      }
+
+      @media (max-width: 768px) {
+        .timing-container {
+          grid-template-columns: 1fr;
+        }
+        .flip-card {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">Travel<span>India</span></div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../destinations.html">Destinations</a></li>
+          <li><a href="../packages.html" class="active">Packages</a></li>
+          <li><a href="../gallery.html">Gallery</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-packages">
+      <div class="hero-text">
+        <h1>Kerala Backwaters Family Tour</h1>
+        <p>
+          Discover serene backwaters, lush landscapes, and floating houseboats in “God’s Own Country.”
+        </p>
+      </div>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+      <a href="../index.html">Home</a> &gt;
+      <a href="../packages.html">Packages</a> &gt;
+      <span>Kerala Backwaters Family</span>
+    </div>
+
+    <!-- Package Details -->
+    <section class="package-details">
+      <h1>Kerala Backwaters Family Tour</h1>
+      <p class="info">
+        🌴 4 Days / 3 Nights — ₹10,999 per person<br />
+        Includes accommodation, breakfast, sightseeing, and houseboat experience.
+      </p>
+
+      <h3>🗺️ Tour Highlights</h3>
+      <ul>
+        <li>Enjoy a traditional houseboat cruise through Alleppey backwaters</li>
+        <li>Visit the scenic Kumarakom Bird Sanctuary</li>
+        <li>Explore Fort Kochi and Chinese Fishing Nets</li>
+        <li>Relax at Marari Beach and watch the sunset</li>
+        <li>Indulge in authentic Kerala cuisine and cultural shows</li>
+      </ul>
+
+      <h3>🕒 Opening & Closing Timings</h3>
+     <!-- 🌴 Kerala Tourist Places 3D Flip Cards -->
+<div class="timing-container">
+  <!-- Alleppey Backwaters -->
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="../images/boat.jpg" alt="Alleppey Backwaters" />
+        <h4>Alleppey Backwaters</h4>
+      </div>
+      <div class="flip-back">
+        <h4>Alleppey Backwaters</h4>
+        <p>🕗 Open 24 Hours</p>
+        <p>Enjoy a serene cruise in Kerala’s famous houseboats through scenic canals and lagoons.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Munnar -->
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="../images/MUNNAR-DARJEELING.jpg" alt="Munnar Hills" />
+        <h4>Munnar</h4>
+      </div>
+      <div class="flip-back">
+        <h4>Munnar</h4>
+        <p>🕗 6:00 AM – 7:00 PM</p>
+        <p>Famous hill station with tea gardens, waterfalls, and breathtaking mountain views.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kochi -->
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="../images/fort.jpeg" alt="Fort Kochi" />
+        <h4>Kochi</h4>
+      </div>
+      <div class="flip-back">
+        <h4>Fort Kochi</h4>
+        <p>🕘 9:00 AM – 6:00 PM</p>
+        <p>Heritage zone with colonial architecture, Chinese fishing nets, and cozy cafes.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wonderla Kochi -->
+  <!-- <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="../images/wonderla2.jpeg" alt="Wonderla Kochi" />
+        <h4>Wonderla Kochi</h4>
+      </div>
+      <div class="flip-back">
+        <h4>Wonderla Kochi</h4>
+        <p>🕘 11:00 AM – 6:00 PM</p>
+        <p>Kerala’s largest amusement park with water rides, thrill zones, and family fun.</p>
+      </div>
+    </div>
+  </div> -->
+
+  <!-- Marari Beach -->
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="../images/mararibeach.jpg" alt="Marari Beach" />
+        <h4>Marari Beach</h4>
+      </div>
+      <div class="flip-back">
+        <h4>Marari Beach</h4>
+        <p>🕗 6:00 AM – 7:00 PM</p>
+        <p>Golden sands and calm waves make it perfect for relaxing and swimming.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Thekkady -->
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="../images/periyar.jpg" alt="Thekkady" />
+        <h4>Thekkady</h4>
+      </div>
+      <div class="flip-back">
+        <h4>Periyar Wildlife Sanctuary</h4>
+        <p>🕘 6:00 AM – 7:00 PM</p>
+        <p>Spot elephants and enjoy boating in Kerala’s best-known wildlife reserve.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wayanad -->
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="../images/wayanad.jpg" alt="Wayanad" />
+        <h4>Wayanad</h4>
+      </div>
+      <div class="flip-back">
+        <h4>Wayanad</h4>
+        <p>🕗 6:00 AM – 6:00 PM</p>
+        <p>Green paradise with waterfalls, caves, and rich tribal culture in the Western Ghats.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vagamon -->
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="../images/img_011.jpg" alt="Vagamon Hills" />
+        <h4>Vagamon</h4>
+      </div>
+      <div class="flip-back">
+        <h4>Vagamon</h4>
+        <p>🕗 6:00 AM – 6:00 PM</p>
+        <p>Tranquil hill station known for meadows, pine forests, and paragliding adventures.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Idukki Arch Dam -->
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="../images/idduki.jpg" alt="Idukki Arch Dam" />
+        <h4>Idukki Arch Dam</h4>
+      </div>
+      <div class="flip-back">
+        <h4>Idukki Arch Dam</h4>
+        <p>🕗 9:00 AM – 5:00 PM</p>
+        <p>One of Asia’s tallest arch dams surrounded by lush green hills and reservoirs.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Varkala Beach -->
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="../images/varkal2.jpg" alt="Varkala Beach" />
+        <h4>Varkala Beach</h4>
+      </div>
+      <div class="flip-back">
+        <h4>Varkala Beach</h4>
+        <p>🕗 6:00 AM – 7:00 PM</p>
+        <p>Beach with dramatic cliffs, yoga centers, and peaceful sunset spots.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kovalam Beach (Thiruvananthapuram) -->
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="../images/kovalam-beach.jpg" alt="Kovalam Beach" />
+        <h4>Kovalam Beach</h4>
+      </div>
+      <div class="flip-back">
+        <h4>Kovalam Beach</h4>
+        <p>🕗 5:30 AM – 7:00 PM</p>
+        <p>Popular beach near Thiruvananthapuram known for lighthouse views and water sports.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Padmanabhaswamy Temple -->
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="../images/padmanabhaswamy.jpg" alt="Padmanabhaswamy Temple" />
+        <h4>Padmanabhaswamy Temple</h4>
+      </div>
+      <div class="flip-back">
+        <h4>Padmanabhaswamy Temple</h4>
+        <p>🕕 3:30 AM – 7:30 PM</p>
+        <p>Ancient temple in Thiruvananthapuram dedicated to Lord Vishnu, famed for its gold treasures.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Silent Valley National Park (Palakkad) -->
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="../images/SilentValleyPark.jpg" alt="Silent Valley" />
+        <h4>Silent Valley</h4>
+      </div>
+      <div class="flip-back">
+        <h4>Silent Valley National Park</h4>
+        <p>🕗 8:00 AM – 5:00 PM</p>
+        <p>Untouched rainforest in Palakkad district, home to rare flora and fauna species.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bekal Fort -->
+  <div class="flip-card">
+    <div class="flip-inner">
+      <div class="flip-front">
+        <img src="../images/bekal-fort.jpg" alt="Bekal Fort" />
+        <h4>Bekal Fort</h4>
+      </div>
+      <div class="flip-back">
+        <h4>Bekal Fort</h4>
+        <p>🕘 8:00 AM – 5:30 PM</p>
+        <p>Massive coastal fort offering stunning views of the Arabian Sea and historic charm.</p>
+      </div>
+    </div>
+  </div>
+   <!-- Munroe Island -->
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="../images/munroe-island.jpg" alt="Munroe Island" />
+          <h4>Munroe Island</h4>
+        </div>
+        <div class="flip-back">
+          <h4>Munroe Island</h4>
+          <p>🕗 6:00 AM – 6:00 PM</p>
+          <p>Peaceful backwater island famous for canoe tours and natural beauty.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gavi -->
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="../images/gavi.jpeg" alt="Gavi Forest" />
+          <h4>Gavi</h4>
+        </div>
+        <div class="flip-back">
+          <h4>Gavi</h4>
+          <p>🕗 6:00 AM – 5:00 PM</p>
+          <p>Eco-tourism destination in Pathanamthitta with trekking and forest safaris.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mankulam -->
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="../images/mankulam.jpg" alt="Mankulam" />
+          <h4>Mankulam</h4>
+        </div>
+        <div class="flip-back">
+          <h4>Mankulam</h4>
+          <p>🕗 6:00 AM – 6:00 PM</p>
+          <p>Hidden gem near Munnar known for waterfalls, wildlife, and jeep safaris.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Athirapally Falls -->
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="../images/athirapally-falls.jpg" alt="Athirapally Falls" />
+          <h4>Athirapally Waterfalls</h4>
+        </div>
+        <div class="flip-back">
+          <h4>Athirapally Waterfalls</h4>
+          <p>🕘 8:00 AM – 6:00 PM</p>
+          <p>Kerala’s largest waterfall, known as the “Niagara of India”.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trivandrum Zoo -->
+    <div class="flip-card">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <img src="../images/Trivandrum-Zoo.jpg" alt="Trivandrum Zoo" />
+          <h4>Thiruvananthapuram Zoo</h4>
+        </div>
+        <div class="flip-back">
+          <h4>Thiruvananthapuram Zoo</h4>
+          <p>🕘 9:00 AM – 5:15 PM</p>
+          <p>Oldest zoo in India with diverse animals, a botanical garden, and a museum.</p>
+        </div>
+      </div>
+    </div>
+</div>
+
+      <h3>📅 Cancellation Policy</h3>
+      <ul>
+        <li>Free cancellation up to 48 hours before travel date.</li>
+        <li>50% refund within 24 hours of the trip start date.</li>
+        <li>No refund for same-day cancellations or no-shows.</li>
+      </ul>
+
+      <a href="../tours-kerala.html" class="book-btn">Book Kerala Tour Now</a>
+    </section>
+
+    <!-- Price Section -->
+    <section class="price-section">
+      <h2>💰 Tour Pricing</h2>
+      <table class="price-table">
+        <tr>
+          <th>Category</th>
+          <th>Price (Per Person)</th>
+          <th>Includes</th>
+        </tr>
+        <tr>
+          <td>Adult</td>
+          <td>₹10,999</td>
+          <td>Hotel + Breakfast + Sightseeing + Houseboat Stay</td>
+        </tr>
+        <tr>
+          <td>Child (Below 10 Years)</td>
+          <td>₹5,999</td>
+          <td>Shared Accommodation + Meals</td>
+        </tr>
+        <tr>
+          <td>Couple</td>
+          <td>₹18,999</td>
+          <td>Private Houseboat + Candlelight Dinner</td>
+        </tr>
+      </table>
+    </section>
+    <!-- 📅 Availability Section -->
+    <section class="availability-section">
+      <h2>📅 Check Availability and Booking</h2>
+      <form class="availability-form">
+        <input type="date" required>
+        <select required>
+          <option value>Select Number of Travelers</option>
+          <option>1 Traveler</option>
+          <option>2 Travelers</option>
+          <option>3 Travelers</option>
+          <option>4+ Travelers</option>
+        </select>
+        <button type="submit" class="check-btn">Check Availability</button>
+        <a href="../booking.html" class="book-btn">Proceed to Booking</a>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 TravelIndia Tours. All Rights Reserved.</p>
+      <div class="socials">
+        <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">YouTube</a>
+      </div>
+    </footer>
+  </body>
+</html>

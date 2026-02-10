@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #333;
+}
+
+/* Header */
+.header {
+  background: #0ea5a4;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #fff700;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  color: #fff700;
+}
+
+/* Hero */
+.hero-booking {
+  background:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/munnarslide.jpg') center/cover no-repeat;
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero-booking h1 {
+  font-size: 36px;
+}
+
+.hero-booking p {
+  font-size: 18px;
+}
+
+/* Booking Form */
+.booking {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.booking h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.booking form label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 500;
+}
+
+.booking form input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.booking form button {
+  width: 100%;
+  background: #0ea5a4;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.booking form button:hover {
+  background: #098b8a;
+}
+
+/* Footer */
+footer {
+  background: #0ea5a4;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+footer .socials a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+footer .socials a:hover {
+  color: #fff700;
+}

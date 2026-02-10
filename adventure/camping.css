@@ -1,0 +1,173 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Header */
+.header {
+ background: #0ea5a4;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.logo span {
+  color: #f1c40f;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #f1c40f;
+}
+
+/* Hero Section */
+.hero {
+  background:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/slide7.jpg") center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+  background-attachment: fixed;
+}
+
+.hero-text h1 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+ text-align: start;
+  padding: 15px;
+  font-size: 14px;
+  background: #eef7f9;
+}
+
+.breadcrumb a {
+  color: #0a3d62;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.breadcrumb span {
+  color: #555;
+}
+
+/* Section Heading */
+.head {
+  text-align: center;
+  margin: 30px 0;
+  font-size: 28px;
+  color: #0a3d62;
+}
+
+/* Camping Section */
+.camping-section {
+  display: flex;
+  justify-content: center;
+  padding: 40px 50px;
+}
+
+.camping-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 1200px;
+}
+
+.text {
+  flex: 1;
+  text-align: justify;
+}
+
+.text h2 {
+  font-size: 24px;
+  color: #0a3d62;
+  margin-bottom: 15px;
+}
+
+.text p {
+  margin-bottom: 18px;
+  line-height: 1.8;
+  color: #333;
+}
+
+.images {
+  flex: 1;
+}
+
+.images img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer */
+footer {
+   background: #0ea5a4;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.footer-content .socials {
+  margin-top: 10px;
+}
+
+.footer-content a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-content a:hover {
+  color: #90e0ef;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .camping-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .images img {
+    width: 100%;
+  }
+}
+
+
+.head{
+    color: violet;
+    text-align: center;
+    margin-top: 30px;
+}
